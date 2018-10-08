@@ -2,9 +2,9 @@
  **Done**  
 2.  Implement basis of basic strategies data base  
  **Almost Done**  
-* add commentaries  
-* fix paths  
-* add tests   
+   * add commentaries  
+   * fix paths  
+   * add tests   
 3.  Implement all main classes  
 * Genetic Cycle
 * Auction Game
