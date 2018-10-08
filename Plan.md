@@ -2,7 +2,7 @@
  **Done**  
 2.  Implement basis of basic strategies data base  
  **Almost Done** 
-* 
+*  
    * add commentaries  
    * fix paths  
    * add tests   
