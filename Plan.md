@@ -16,7 +16,7 @@
 * add commentaries  
 * add tests  
 * add documentation  
-6.  Implement proper makefile  
+6.  Implement makefile  
 * add documentation  
 7.  Load all documentation on github  
 8.  Create a lot of basic strategies  
