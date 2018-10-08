@@ -1,1 +1,3 @@
-Welcome to the auctionstrategy wiki!
+This wiki contains:
+Architecture of the project
+Plan of work on project
