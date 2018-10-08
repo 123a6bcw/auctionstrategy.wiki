@@ -9,8 +9,8 @@
 * Genetic Cycle
 * Auction Game
 * Data Base of players
-** add commentaries  
-** add tests
+  * add commentaries  
+  * add tests
 4.  Implement basicStrategiesManipulator.py and Strategies Controller  
 * basicStrategiesManipulator.py
 * Strategies Controller
