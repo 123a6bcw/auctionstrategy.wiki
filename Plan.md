@@ -9,3 +9,4 @@
 * Add tests
 * Fix commentaries
 * (Finally) add script for editing strategies
+* Fix architecture picture.
