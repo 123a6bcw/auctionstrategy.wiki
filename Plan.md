@@ -2,7 +2,7 @@
 
 ## GUI (Java): 
 * Improve code (speed and codestyle, work with strings)
-* Speed up collecting statistic.
+* Speed up collecting statistic. **(No longer required)**
 * Add commentaries
 
 ## Main:
