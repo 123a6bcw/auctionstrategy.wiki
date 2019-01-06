@@ -11,4 +11,8 @@
 * ~~Change the way of storing statistic. From storing just everything and then convert it into meaningful information on Java to creating and storing only valualbe coded info and then uncodding it on Java. **(DONE)**~~  
 * Fix commentaries
 * (Finally) add script for editing strategies
+* Add one buyer and seller strategies
+
+***
+
 * Fix architecture picture.
